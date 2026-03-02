@@ -13,6 +13,7 @@ x86/
 # ASP.NET Core
 ############################
 appsettings.Local.json
+appsettings.Development.json
 appsettings.*.Local.json
 appsettings.*.Secrets.json
 secrets.json
@@ -55,3 +56,4 @@ logs/
 ############################
 node_modules/
 wwwroot/lib/
+MCSConnection/wwwroot/lib/
